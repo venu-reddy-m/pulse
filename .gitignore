@@ -1,0 +1,13 @@
+# build output
+/bin/
+pulse
+
+# go
+*.test
+*.out
+coverage.*
+
+# editor / os
+.DS_Store
+.idea/
+.vscode/
